@@ -1,0 +1,26 @@
+body {
+    background-color: #000000;
+}
+.container {
+    margin: 100px 0 0 200px;
+    width : 70%;
+    height : 450px;
+    display: flex; 
+    justify-content: center;
+    gap: 10px;
+}
+
+.container img {
+    width : 20%;
+    height : 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.19);
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19); 
+    transition: all ease-in-out 0.5s; 
+}
+
+.container img:hover {
+    width : 30%;
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.24), 0 17px 50px 0 rgba(0,0,0,0.19);
+}
